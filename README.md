@@ -114,9 +114,9 @@ This also means that: for X-axis and Y-axis type constraints (e.g. leading ancho
   
   - the 2nd attribute **Alt 2nd Item** is:
   
-        1 = notAnItem, this is used when you just want to use the constant instead of calculation
-        2 = deviceScreen, the dimension of the screen of the device
-        3 = uiItem(UIView?), another descendent of UIView, note that if you use this option in Interface Builder, you must set the value of the UIView in the code because it is not possible to do this in Interface Builder. See Programmatically below.
+        0 = notAnItem, this is used when you just want to use the constant instead of calculation
+        1 = deviceScreen, the dimension of the screen of the device
+        2 = uiItem(UIView?), another descendent of UIView, note that if you use this option in Interface Builder, you must set the value of the UIView in the code because it is not possible to do this in Interface Builder. See Programmatically below.
   
   - the 3rd attribute **Alt Calc Basis** is an integer that corresponds to the following:
 
